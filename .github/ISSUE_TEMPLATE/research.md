@@ -1,5 +1,6 @@
 ---
 name: Research task
+about: Create a research task
 ---
 
 A clear and concise description of the task.
